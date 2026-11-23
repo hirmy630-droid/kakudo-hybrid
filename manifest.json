@@ -1,10 +1,7 @@
 {
-  "id": "./",
-  "name": "角度",
+  "name": "角度 - KYOWA ROOF",
   "short_name": "角度",
-  "lang": "ja",
-  "start_url": "./index.html?v=20261010-1630",
-  "scope": "./",
+  "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#09090b",
   "theme_color": "#09090b",
@@ -12,14 +9,12 @@
     {
       "src": "./icon-192.png",
       "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
+      "type": "image/png"
     },
     {
       "src": "./icon-512.png",
       "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
+      "type": "image/png"
     }
   ]
 }

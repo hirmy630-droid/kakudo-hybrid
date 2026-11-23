@@ -61,9 +61,9 @@ html,body,main,#fullView{touch-action:pan-x pan-y}
 /* 数字キーを00キーと同じ背景に固定 */
 .key-row.digits button{background:linear-gradient(180deg,#303034 0%,#222225 48%,#18181b 100%)!important}
 
-/* iPad：計算入力と作図を同時表示 */
-@media (min-width:700px){
- main{max-width:1200px;display:grid;grid-template-columns:minmax(0,0.9fr) minmax(0,1.1fr);column-gap:18px;align-items:start}
+/* iPad：計算入力と作図を同時表示（iPhone横向き誤爆防止のためmin-height:500px併用） */
+@media (min-width:700px) and (min-height:500px){
+ main{max-width:1200px;display:grid;grid-template-columns:minmax(0,0.9fr) minmax(0,1.1fr);column-gap:18px;align-items:start;padding-left:max(14px,env(safe-area-inset-left));padding-right:max(14px,env(safe-area-inset-right))}
  .app-heading{grid-column:1 / -1}
  .panel{grid-column:1;grid-row:2}
  .results{grid-column:1;grid-row:3}
