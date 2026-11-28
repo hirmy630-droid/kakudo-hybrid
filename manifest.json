@@ -1,19 +1,21 @@
 {
-  "name": "角度 - KYOWA ROOF",
+  "name": "角度",
   "short_name": "角度",
-  "start_url": "./index.html",
+  "description": "勾配・角度・水平寸法・勾配幅・斜辺の計算と作図ツール",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#09090b",
   "theme_color": "#09090b",
   "icons": [
     {
-      "src": "./icon-192.png",
-      "sizes": "192x192",
+      "src": "./icon-180.png?v=20261129-0040",
+      "sizes": "180x180",
       "type": "image/png"
     },
     {
-      "src": "./icon-512.png",
-      "sizes": "512x512",
+      "src": "./icon-192.png?v=20261129-0040",
+      "sizes": "192x192",
       "type": "image/png"
     }
   ]
